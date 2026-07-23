@@ -135,9 +135,8 @@ app.post("/Registrar", (req, res) => {
     `);
 });
 
-app.listen(3000, () => {
-    console.log("==========================================");
-    console.log("|   --- SERVIDOR EXPRESS OPERATIVO ---   |");
-    console.log("==========================================");
-    console.log("RUTA PRINCIPAL : http://localhost:3000\n");
+// Cambia tu app.listen por esto:
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+    console.log(`Servidor corriendo en el puerto ${PORT}`);
 });
